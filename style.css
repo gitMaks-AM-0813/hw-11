@@ -1,0 +1,31 @@
+.parent {
+    background-color: green;
+    width: 350px;
+    height: 220px;
+    
+    margin: 30px;
+    border: dotted red 2px;
+}
+/* second task */
+.pane {
+    width: 320px;
+    margin: 0 auto;
+    background-color: red;
+    border: solid green 3px;
+    color: white;
+    
+}
+ 
+.pane-hidden  {
+    display: none;
+}
+.button {
+    display: block;
+    margin: 0 auto;
+}
+.button{
+    border-radius: 50%;
+    background-color: blue;
+    color: white;
+    border: purple 2px solid;
+}
